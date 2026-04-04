@@ -1,0 +1,72 @@
+[workspace]
+members = [
+    "crates/claw-core",
+    "crates/claw-providers",
+    "crates/claw-tools",
+    "crates/claw-cli",
+    "crates/claw-config",
+    "crates/claw-mcp",
+    "crates/claw-sandbox",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["Claw Code Contributors"]
+repository = "https://github.com/vikrant-project/claw-code"
+
+[workspace.dependencies]
+# Async runtime
+tokio = { version = "1.41", features = ["full"] }
+tokio-stream = "0.1"
+
+# HTTP & API clients
+reqwest = { version = "0.12", features = ["json", "stream"] }
+hyper = { version = "1.5", features = ["full"] }
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+# CLI & TUI
+clap = { version = "4.5", features = ["derive", "cargo"] }
+ratatui = "0.29"
+crossterm = "0.28"
+indicatif = "0.17"
+dialoguer = "0.11"
+async-trait = "0.1"
+console = "0.15"
+
+# Terminal & Colors
+colored = "2.1"
+syntect = "5.2"
+
+# Error handling
+anyhow = "1.0"
+thiserror = "2.0"
+
+# Utilities
+chrono = { version = "0.4", features = ["serde"] }
+uuid = { version = "1.11", features = ["v4", "serde"] }
+dirs = "5.0"
+shellexpand = "3.1"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Security
+ring = "0.17"
+base64 = "0.22"
+
+# Process management
+which = "7.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

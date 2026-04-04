@@ -1,0 +1,11 @@
+.git
+target
+.env
+*.swp
+*.swo
+*~
+.DS_Store
+.idea
+.vscode
+*.log
+Cargo.lock

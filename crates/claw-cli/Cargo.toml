@@ -1,0 +1,31 @@
+[package]
+name = "claw-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "claw"
+path = "src/main.rs"
+
+[dependencies]
+tokio.workspace = true
+clap.workspace = true
+ratatui.workspace = true
+crossterm.workspace = true
+indicatif.workspace = true
+dialoguer.workspace = true
+console.workspace = true
+colored.workspace = true
+syntect.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+
+claw-core = { path = "../claw-core" }
+claw-providers = { path = "../claw-providers" }
+claw-tools = { path = "../claw-tools" }
+claw-config = { path = "../claw-config" }
+claw-mcp = { path = "../claw-mcp" }
