@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Claw Code - One-Line Installer
-# Usage: curl -fsSL https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.sh | sh
+# Usage: curl -fsSL https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.sh | sh
 
 set -e
 
@@ -39,7 +39,7 @@ else
         # Clone and build from source
         TEMP_DIR=$(mktemp -d)
         cd "$TEMP_DIR"
-        git clone https://github.com/vikrant-project/claw-code.git
+        git clone https://github.com/dreamagent-xyz/claw-code.git
         cd claw-code
         cargo build --release
         cargo install --path crates/claw-cli
@@ -58,5 +58,5 @@ echo "  1. Run 'claw' to start the interactive agent"
 echo "  2. First time? Run 'claw setup' to configure"
 echo "  3. Get help: claw --help"
 echo ""
-echo "Documentation: https://github.com/vikrant-project/claw-code"
+echo "Documentation: https://github.com/dreamagent-xyz/claw-code"
 echo ""

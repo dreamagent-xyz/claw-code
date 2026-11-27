@@ -1,5 +1,5 @@
 # Claw Code Installer for Windows
-# Usage: powershell -c "irm https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.ps1 | iex"
+# Usage: powershell -c "irm https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.ps1 | iex"
 
 Write-Host "=============================================="
 Write-Host "  Installing Claw Code CLI Agent"
@@ -29,7 +29,7 @@ try {
     Write-Host "Installing from source..."
     $tempDir = New-TemporaryFile | ForEach-Object { Remove-Item $_; New-Item -ItemType Directory -Path $_ }
     Set-Location $tempDir
-    git clone https://github.com/vikrant-project/claw-code.git
+    git clone https://github.com/dreamagent-xyz/claw-code.git
     Set-Location claw-code
     cargo build --release
     cargo install --path crates/claw-cli
@@ -47,5 +47,5 @@ Write-Host "  1. Run 'claw' to start the interactive agent"
 Write-Host "  2. First time? Run 'claw setup' to configure"
 Write-Host "  3. Get help: claw --help"
 Write-Host ""
-Write-Host "Documentation: https://github.com/vikrant-project/claw-code"
+Write-Host "Documentation: https://github.com/dreamagent-xyz/claw-code"
 Write-Host ""

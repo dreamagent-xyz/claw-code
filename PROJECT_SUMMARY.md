@@ -2,7 +2,7 @@
 
 ## 🎉 Project Completion Status: ✅ COMPLETE
 
-**Repository:** https://github.com/vikrant-project/claw-code  
+**Repository:** https://github.com/dreamagent-xyz/claw-code  
 **Status:** Public  
 **Language:** Rust  
 **License:** MIT
@@ -105,12 +105,12 @@ All installation methods are ready and documented:
 
 1. **Quick Install (Shell):**
    ```bash
-   curl -fsSL https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.sh | sh
+   curl -fsSL https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.sh | sh
    ```
 
 2. **Quick Install (PowerShell):**
    ```powershell
-   irm https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.ps1 | iex
+   irm https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.ps1 | iex
    ```
 
 3. **Cargo:**
@@ -120,13 +120,13 @@ All installation methods are ready and documented:
 
 4. **Docker:**
    ```bash
-   docker pull ghcr.io/vikrant-project/claw-code
-   docker run -it ghcr.io/vikrant-project/claw-code
+   docker pull ghcr.io/dreamagent-xyz/claw-code
+   docker run -it ghcr.io/dreamagent-xyz/claw-code
    ```
 
 5. **From Source:**
    ```bash
-   git clone https://github.com/vikrant-project/claw-code.git
+   git clone https://github.com/dreamagent-xyz/claw-code.git
    cd claw-code
    cargo build --release
    cargo install --path crates/claw-cli
@@ -251,9 +251,9 @@ Complete documentation provided in README.md including:
 
 ## 🔗 Links
 
-- **Repository**: https://github.com/vikrant-project/claw-code
-- **Issues**: https://github.com/vikrant-project/claw-code/issues
-- **Discussions**: https://github.com/vikrant-project/claw-code/discussions
+- **Repository**: https://github.com/dreamagent-xyz/claw-code
+- **Issues**: https://github.com/dreamagent-xyz/claw-code/issues
+- **Discussions**: https://github.com/dreamagent-xyz/claw-code/discussions
 
 ---
 

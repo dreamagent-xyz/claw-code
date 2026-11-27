@@ -112,4 +112,4 @@ claw
 
 ## Need Help?
 
-Open an issue at: https://github.com/vikrant-project/claw-code/issues
+Open an issue at: https://github.com/dreamagent-xyz/claw-code/issues

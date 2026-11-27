@@ -15,7 +15,7 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 authors = ["Claw Code Contributors"]
-repository = "https://github.com/vikrant-project/claw-code"
+repository = "https://github.com/dreamagent-xyz/claw-code"
 
 [workspace.dependencies]
 # Async runtime

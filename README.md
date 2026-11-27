@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Rust](https://img.shields.io/badge/rust-1.83%2B-orange.svg)](https://www.rust-lang.org/)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/vikrant-project/claw-code/pulls)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/dreamagent-xyz/claw-code/pulls)
 
 **The fastest, most powerful, and easiest-to-use AI CLI agent.** Built from the ground up in Rust for blazing performance, zero-friction setup, and production-ready reliability.
 
@@ -21,13 +21,13 @@ Claw Code is a **complete rewrite** and **1000x improvement** over existing CLI 
 ### 🎯 **Zero-Friction Setup**
 ```bash
 # One command to install
-curl -fsSL https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.sh | sh
 
 # Or with Cargo
 cargo install claw-cli
 
 # Or with Docker
-docker run -it ghcr.io/vikrant-project/claw-code
+docker run -it ghcr.io/dreamagent-xyz/claw-code
 ```
 
 ### 🤖 **Multi-Provider AI Support**
@@ -76,12 +76,12 @@ Out-of-the-box support for:
 
 #### Linux / macOS
 ```bash
-curl -fsSL https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.sh | sh
 ```
 
 #### Windows (PowerShell)
 ```powershell
-irm https://raw.githubusercontent.com/vikrant-project/claw-code/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/dreamagent-xyz/claw-code/main/install.ps1 | iex
 ```
 
 ### Install with Cargo
@@ -91,7 +91,7 @@ cargo install claw-cli
 
 ### Install from Source
 ```bash
-git clone https://github.com/vikrant-project/claw-code.git
+git clone https://github.com/dreamagent-xyz/claw-code.git
 cd claw-code
 cargo build --release
 cargo install --path crates/claw-cli
@@ -100,13 +100,13 @@ cargo install --path crates/claw-cli
 ### Docker
 ```bash
 # Pull the image
-docker pull ghcr.io/vikrant-project/claw-code:latest
+docker pull ghcr.io/dreamagent-xyz/claw-code:latest
 
 # Run interactively
-docker run -it -v $(pwd):/workspace ghcr.io/vikrant-project/claw-code
+docker run -it -v $(pwd):/workspace ghcr.io/dreamagent-xyz/claw-code
 
 # Run a single command
-docker run -v $(pwd):/workspace ghcr.io/vikrant-project/claw-code run "analyze this code"
+docker run -v $(pwd):/workspace ghcr.io/dreamagent-xyz/claw-code run "analyze this code"
 ```
 
 ---
@@ -354,7 +354,7 @@ tool_registry.register(Box::new(MyCustomTool));
 
 ### Build from Source
 ```bash
-git clone https://github.com/vikrant-project/claw-code.git
+git clone https://github.com/dreamagent-xyz/claw-code.git
 cd claw-code
 cargo build --release
 ```
@@ -445,9 +445,9 @@ sudo usermod -aG docker $USER
 
 ## 📚 Resources
 
-- **Documentation**: [https://github.com/vikrant-project/claw-code/wiki](https://github.com/vikrant-project/claw-code/wiki)
-- **Issues**: [https://github.com/vikrant-project/claw-code/issues](https://github.com/vikrant-project/claw-code/issues)
-- **Discussions**: [https://github.com/vikrant-project/claw-code/discussions](https://github.com/vikrant-project/claw-code/discussions)
+- **Documentation**: [https://github.com/dreamagent-xyz/claw-code/wiki](https://github.com/dreamagent-xyz/claw-code/wiki)
+- **Issues**: [https://github.com/dreamagent-xyz/claw-code/issues](https://github.com/dreamagent-xyz/claw-code/issues)
+- **Discussions**: [https://github.com/dreamagent-xyz/claw-code/discussions](https://github.com/dreamagent-xyz/claw-code/discussions)
 
 ---
 
@@ -459,8 +459,8 @@ If you find Claw Code useful, please consider giving it a star on GitHub!
 
 ## 📧 Contact
 
-- **Issues**: [GitHub Issues](https://github.com/vikrant-project/claw-code/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/vikrant-project/claw-code/discussions)
+- **Issues**: [GitHub Issues](https://github.com/dreamagent-xyz/claw-code/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/dreamagent-xyz/claw-code/discussions)
 
 ---
 
